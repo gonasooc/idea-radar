@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T20:16:47.586Z",
+  "updatedAt": "2026-12-04T02:30:57.455Z",
   "lastCollectedDate": "2026-12-04",
   "months": [
     {
       "key": "2026-12",
       "hasShowhn": true,
       "counts": {
-        "geeknews-show": 62,
-        "syde": 30,
+        "geeknews-show": 68,
+        "syde": 31,
         "jocohunt": 11,
         "ilddan": 1,
         "producthunt": 126,
-        "showhn": 751
+        "showhn": 787
       }
     },
     {
@@ -83,44 +83,44 @@
   ],
   "sources": {
     "geeknews-show": {
-      "lastSuccessAt": "2026-12-03T20:16:47.586Z",
+      "lastSuccessAt": "2026-12-04T02:30:57.455Z",
       "lastRawCount": 40,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "disquiet": {
-      "lastSuccessAt": "2026-12-03T20:16:47.586Z",
+      "lastSuccessAt": "2026-12-04T02:30:57.455Z",
       "lastRawCount": 40,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "syde": {
-      "lastSuccessAt": "2026-12-03T20:16:47.586Z",
+      "lastSuccessAt": "2026-12-04T02:30:57.455Z",
       "lastRawCount": 20,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "jocohunt": {
-      "lastSuccessAt": "2026-12-03T20:16:47.586Z",
+      "lastSuccessAt": "2026-12-04T02:30:57.455Z",
       "lastRawCount": 404,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "ilddan": {
-      "lastSuccessAt": "2026-12-03T20:16:47.586Z",
+      "lastSuccessAt": "2026-12-04T02:30:57.455Z",
       "lastRawCount": 24,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "producthunt": {
-      "lastSuccessAt": "2026-12-03T20:16:47.586Z",
+      "lastSuccessAt": "2026-12-04T02:30:57.455Z",
       "lastRawCount": 50,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "showhn": {
-      "lastSuccessAt": "2026-12-03T20:16:47.586Z",
-      "lastRawCount": 797,
+      "lastSuccessAt": "2026-12-04T02:30:57.455Z",
+      "lastRawCount": 814,
       "consecutiveFailures": 0,
       "lastError": null
     }
