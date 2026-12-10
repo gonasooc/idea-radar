@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:35:03.909Z",
-  "lastCollectedDate": "2026-12-09",
+  "updatedAt": "2026-12-10T08:33:39.895Z",
+  "lastCollectedDate": "2026-12-10",
   "months": [
     {
       "key": "2026-12",
       "hasShowhn": true,
       "counts": {
-        "geeknews-show": 164,
-        "syde": 72,
-        "jocohunt": 35,
+        "geeknews-show": 177,
+        "syde": 74,
+        "jocohunt": 40,
         "ilddan": 2,
-        "producthunt": 358,
+        "producthunt": 387,
         "disquiet": 309,
-        "showhn": 1670
+        "showhn": 1828
       }
     },
     {
@@ -84,44 +84,44 @@
   ],
   "sources": {
     "geeknews-show": {
-      "lastSuccessAt": "2026-12-09T13:35:03.909Z",
+      "lastSuccessAt": "2026-12-10T08:33:39.895Z",
       "lastRawCount": 40,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "disquiet": {
-      "lastSuccessAt": "2026-12-09T13:35:03.909Z",
+      "lastSuccessAt": "2026-12-10T08:33:39.895Z",
       "lastRawCount": 40,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "syde": {
-      "lastSuccessAt": "2026-12-09T13:35:03.909Z",
+      "lastSuccessAt": "2026-12-10T08:33:39.895Z",
       "lastRawCount": 20,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "jocohunt": {
-      "lastSuccessAt": "2026-12-09T13:35:03.909Z",
-      "lastRawCount": 428,
+      "lastSuccessAt": "2026-12-10T08:33:39.895Z",
+      "lastRawCount": 433,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "ilddan": {
-      "lastSuccessAt": "2026-12-09T13:35:03.909Z",
+      "lastSuccessAt": "2026-12-10T08:33:39.895Z",
       "lastRawCount": 24,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "producthunt": {
-      "lastSuccessAt": "2026-12-09T13:35:03.909Z",
+      "lastSuccessAt": "2026-12-10T08:33:39.895Z",
       "lastRawCount": 50,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "showhn": {
-      "lastSuccessAt": "2026-12-09T13:35:03.909Z",
-      "lastRawCount": 699,
+      "lastSuccessAt": "2026-12-10T08:33:39.895Z",
+      "lastRawCount": 787,
       "consecutiveFailures": 0,
       "lastError": null
     }
