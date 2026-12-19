@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T23:02:39.784Z",
+  "updatedAt": "2026-12-19T06:55:44.748Z",
   "lastCollectedDate": "2026-12-19",
   "months": [
     {
       "key": "2026-12",
       "hasShowhn": true,
       "counts": {
-        "geeknews-show": 321,
-        "syde": 154,
+        "geeknews-show": 327,
+        "syde": 159,
         "jocohunt": 59,
         "ilddan": 2,
         "producthunt": 646,
         "disquiet": 687,
-        "showhn": 3435
+        "showhn": 3458
       }
     },
     {
@@ -84,31 +84,31 @@
   ],
   "sources": {
     "geeknews-show": {
-      "lastSuccessAt": "2026-12-18T23:02:39.784Z",
+      "lastSuccessAt": "2026-12-19T06:55:44.748Z",
       "lastRawCount": 40,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "disquiet": {
-      "lastSuccessAt": "2026-12-18T23:02:39.784Z",
+      "lastSuccessAt": "2026-12-19T06:55:44.748Z",
       "lastRawCount": 40,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "syde": {
-      "lastSuccessAt": "2026-12-18T23:02:39.784Z",
+      "lastSuccessAt": "2026-12-19T06:55:44.748Z",
       "lastRawCount": 20,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "jocohunt": {
-      "lastSuccessAt": "2026-12-18T23:02:39.784Z",
+      "lastSuccessAt": "2026-12-19T06:55:44.748Z",
       "lastRawCount": 450,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "ilddan": {
-      "lastSuccessAt": "2026-12-18T23:02:39.784Z",
+      "lastSuccessAt": "2026-12-19T06:55:44.748Z",
       "lastRawCount": 24,
       "consecutiveFailures": 0,
       "lastError": null,
@@ -118,14 +118,14 @@
       }
     },
     "producthunt": {
-      "lastSuccessAt": "2026-12-18T23:02:39.784Z",
+      "lastSuccessAt": "2026-12-19T06:55:44.748Z",
       "lastRawCount": 50,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "showhn": {
-      "lastSuccessAt": "2026-12-18T23:02:39.784Z",
-      "lastRawCount": 840,
+      "lastSuccessAt": "2026-12-19T06:55:44.748Z",
+      "lastRawCount": 843,
       "consecutiveFailures": 0,
       "lastError": null
     }
