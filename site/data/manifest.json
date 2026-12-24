@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T07:50:53.782Z",
-  "lastCollectedDate": "2026-12-24",
+  "updatedAt": "2026-12-24T23:45:10.384Z",
+  "lastCollectedDate": "2026-12-25",
   "months": [
     {
       "key": "2026-12",
       "hasShowhn": true,
       "counts": {
-        "geeknews-show": 416,
-        "syde": 216,
-        "jocohunt": 79,
+        "geeknews-show": 422,
+        "syde": 223,
+        "jocohunt": 82,
         "ilddan": 2,
-        "producthunt": 770,
+        "producthunt": 784,
         "disquiet": 976,
-        "showhn": 4340
+        "showhn": 4467
       }
     },
     {
@@ -84,52 +84,48 @@
   ],
   "sources": {
     "geeknews-show": {
-      "lastSuccessAt": "2026-12-24T07:50:53.782Z",
+      "lastSuccessAt": "2026-12-24T23:45:10.384Z",
       "lastRawCount": 40,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "disquiet": {
-      "lastSuccessAt": "2026-12-24T07:50:53.782Z",
+      "lastSuccessAt": "2026-12-24T23:45:10.384Z",
       "lastRawCount": 40,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "syde": {
-      "lastSuccessAt": "2026-12-24T07:50:53.782Z",
+      "lastSuccessAt": "2026-12-24T23:45:10.384Z",
       "lastRawCount": 20,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "jocohunt": {
-      "lastSuccessAt": "2026-12-23T23:50:40.888Z",
-      "lastRawCount": 470,
-      "consecutiveFailures": 1,
-      "lastError": {
-        "at": "2026-12-24T07:50:53.782Z",
-        "kind": "parse",
-        "message": "The operation was aborted due to timeout"
-      }
+      "lastSuccessAt": "2026-12-24T23:45:10.384Z",
+      "lastRawCount": 473,
+      "consecutiveFailures": 0,
+      "lastError": null
     },
     "ilddan": {
-      "lastSuccessAt": "2026-12-24T07:50:53.782Z",
+      "lastSuccessAt": "2026-12-24T23:45:10.384Z",
       "lastRawCount": 24,
       "consecutiveFailures": 0,
       "lastError": null,
       "staleNew": {
-        "days": 19,
+        "days": 20,
         "lastNewDate": "2026-12-05"
       }
     },
     "producthunt": {
-      "lastSuccessAt": "2026-12-24T07:50:53.782Z",
+      "lastSuccessAt": "2026-12-24T23:45:10.384Z",
       "lastRawCount": 50,
       "consecutiveFailures": 0,
       "lastError": null
     },
     "showhn": {
-      "lastSuccessAt": "2026-12-24T07:50:53.782Z",
-      "lastRawCount": 736,
+      "lastSuccessAt": "2026-12-24T23:45:10.384Z",
+      "lastRawCount": 764,
       "consecutiveFailures": 0,
       "lastError": null
     }
